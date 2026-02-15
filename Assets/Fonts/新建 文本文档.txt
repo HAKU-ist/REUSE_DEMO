@@ -1,0 +1,6 @@
+A/D 移动
+E 组合身体
+E 组合吹风机
+Space 喷气
+长按 Space 喷气
+Shift 解体——__

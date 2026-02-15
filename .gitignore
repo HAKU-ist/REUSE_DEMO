@@ -1,0 +1,54 @@
+﻿# ========== Unity ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Unity 自带的自动生成文件
+*.unityproj
+*.sln
+*.csproj
+*.pidb
+*.svd
+*.user
+*.userprefs
+*.booproj
+
+# Crash 日志
+sysinfo.txt
+
+# ========== OS / 编辑器 临时文件 ==========
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VS / Rider / VSCode
+.vs/
+.idea/
+.vscode/
+
+# JetBrains Rider
+*.sln.iml
+
+# 其他
+*.swp
+*.tmp
+*.bak
+
+# ========== 打包输出（如果以后有） ==========
+[Bb]in/
+[Oo]ut/
+[Ll]ogs/
+*.apk
+*.aab
+*.app
+*.exe
+*.ipa
